@@ -43,7 +43,8 @@
         </intent>
     </queries>
 
-    <user-permissions android:name"andorid.permission.ACCESS_FINE_LOCATION"/>
-    <user-permissions android:name"andorid.permission.ACCESS_COARSE_LOCATION"/>
-
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    
 </manifest>
