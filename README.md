@@ -11,6 +11,10 @@ Aplikasi Geo-Catatan adalah aplikasi Flutter yang digunakan untuk menandai lokas
 3. Simpan Data: (Opsional) Gunakan SharedPreferences atau Hive agar data tidak hilang saat aplikasi ditutup.
 
 ## HASIL
+![hapuis](https://github.com/user-attachments/assets/bae1c363-9e2f-4d5b-82f4-bc3c7b410d85)
+![final](https://github.com/user-attachments/assets/99d33485-188c-49b5-807f-bbeaea93bb78)
+
+
 
 
 
