@@ -3,18 +3,12 @@
 **NIM   : 362458302012**
 
 ## Deskripsi
-Aplikasi ini merupakan hasil praktikum Flutter yang menggunakan package geolator dan juga geocoding untuk mendeteksi lokasi pengguna (latitude dan longitude) serta menampilkan alamat lengkap berdasarkan koordinat yang diperoleh secara otomatis.
+Aplikasi Geo-Catatan adalah aplikasi Flutter yang digunakan untuk menandai lokasi di peta menggunakan GPS dan layanan geolokasi. Pengguna dapat melakukan long-press pada peta untuk menambahkan marker, melihat alamat melalui reverse geocoding, serta menyimpan dan menghapus catatan lokasi. Aplikasi ini memanfaatkan OpenStreetMap melalui flutter_map dan mampu menyimpan data secara lokal menggunakan SharedPreferences.
 
-## Tugas 1 Geocoding (Alamat dari Koordinat)
-Saat ini kita hanya menampilkan Lat/Lng. Buatlah agar aplikasi menampilkan alamat
-(nama jalan, kota, dll) dari koordinat yang didapat.
-Petunjuk:
-1. Anda sudah menambahkan paket geocoding di pubspec.yaml.
-2. Import paketnya: import ’package:geocoding/geocoding.dart’;
-3. Buat variabel String? currentAddress; di MyHomePageState.
-4. Buat fungsi baru getAddressFromLatLng(Position position).
-5. Panggil fungsi getAddressFromLatLng( currentPosition!) di dalam getLocation dan startTracking (di dalam .listen()) setelah setState untuk currentPosition.
-6. Tampilkan currentAddress di UI Anda, di bawah Lat/Lng.
+## Tugas Mandiri
+1. Kustomisasi Marker: Ubah ikon marker agar berbeda-beda tergantung jenis catatan (misal: Toko, Rumah, Kantor).
+2. Hapus Data: Tambahkan fitur untuk menghapus marker yang sudah dibuat.
+3. Simpan Data: (Opsional) Gunakan SharedPreferences atau Hive agar data tidak hilang saat aplikasi ditutup.
 
 ## HASIL
 
